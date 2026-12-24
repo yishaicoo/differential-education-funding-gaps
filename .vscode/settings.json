@@ -1,0 +1,4 @@
+{
+    "python.defaultInterpreterPath": "/opt/anaconda3/envs/Data_analysis/bin/python",
+    "python.terminal.activateEnvironment": true
+}
